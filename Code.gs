@@ -52,6 +52,8 @@ function deleteRecords_(job,docs,email,deleteJob){
  }
 }
 function dispatch_(b,email,c){
+ if(b.action==='archiveList')return archiveList_(b,email);
+ if(b.action==='archiveFile')return archiveFile_(b,email);
  if(b.action==='drawingList')return drawingList_(b,email);
  if(b.action==='drawingFile')return drawingFile_(b,email);
  if(b.action==='state')return state_(email,c);
